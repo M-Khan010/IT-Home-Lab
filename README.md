@@ -14,7 +14,7 @@ A routed network built in Cisco Packet Tracer with a router, two switches, a ser
 ![Network topology](DHCP Topology.png)
 
 **2. DHCP Settings(address, subnet mask, default gateway and DNS server)**
-![IP settings](IP Config.png)
+![IP settings](<IP Config.png>)
 
 **3. Web test: intranet.local opens the Cisco Packet Tracer welcome page**
 ![Web test](Web Test.png) 
