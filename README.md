@@ -11,17 +11,26 @@ A routed network built in Cisco Packet Tracer with a router, two switches, a ser
 
 ## Evidence
 **1. Network topology**
-![Network topology](<DHCP Topology.png>)
+
+
 <img src="DHCP%20Topology.png" width="400">
 
+
 **2. DHCP Settings(address, subnet mask, default gateway and DNS server)**
-![IP settings](<IP Config.png>)
+
+
+<img src="IP%20Config.png" width="400">
+
 
 **3. Web test: intranet.local opens the Cisco Packet Tracer welcome page**
-![Web test](<Web Test.png>) 
+
+
+<img src="Web%20Test.png" width="400">
+
 
 **4. Ping across networks**
-![Ping Test](<Ping Test.png>)
+
+<img src="Ping%20Test.png" width="400">
 
 ## Problem and fix
 Pinging across the two networks failed at first because the default gateways were missing. I added a gateway to each DHCP pool, renewed the addresses and retested. The first ping lost a packet while ARP resolved the addresses, and the second was clean.
