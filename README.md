@@ -17,7 +17,7 @@ A routed network built in Cisco Packet Tracer with a router, two switches, a ser
 ![IP settings](IP Config.png)
 
 **3. Web test: intranet.local opens the Cisco Packet Tracer welcome page**
-![Web test](Web Test.png)
+![Web test](Web Test.png) 
 
 **4. Ping across networks**
 ![Ping Test](Ping Test.png)
